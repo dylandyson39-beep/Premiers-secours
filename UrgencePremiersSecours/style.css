@@ -1,0 +1,47 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f5f5f5;
+}
+
+header {
+  background: #c62828;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+}
+
+.urgence {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  padding: 1rem;
+}
+
+.urgence button {
+  padding: 1rem;
+  font-size: 16px;
+  border: none;
+  border-radius: 10px;
+  background: #e53935;
+  color: white;
+  cursor: pointer;
+}
+
+.fiche {
+  background: white;
+  margin: 1rem;
+  padding: 1rem;
+  border-radius: 10px;
+}
+
+.note {
+  text-align: center;
+  font-size: 14px;
+}
+
+footer {
+  text-align: center;
+  font-size: 12px;
+  padding: 1rem;
+}
